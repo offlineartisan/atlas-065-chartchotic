@@ -1,10 +1,16 @@
 # atlas-065-chartchotic
 
-Rhythm-game-style scrolling MIDI note visualizer
+**Note lanes** · Add ratchets and accents across MIDI lanes.
+
+![Atlas 065 Note lanes CLAP editor with Lane, Span, Length and Accent controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [noahbaxter/chartchotic](https://github.com/noahbaxter/chartchotic) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Rhythm-game-style scrolling MIDI note visualizer
 
 ## Download (Linux & macOS CLAP)
 
